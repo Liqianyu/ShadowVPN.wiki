@@ -7,6 +7,7 @@ ShadowVPN is a fast, safe VPN based on libsodium.
 - Getting Started
     * [Tutorial]
     * [中文教程][Chinese Readme]
+    * [Setting up ShadowVPN on Debian](http://cuonic.com/posts/setting-up-shadowvpn-on-debian)
 - Other Platforms
     * [Android](https://github.com/clowwindy/ShadowVPNAndroid)
 - Advanced Usage
