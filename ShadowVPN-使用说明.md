@@ -1,8 +1,6 @@
 ShadowVPN
 =========
 
-[![Build Status]][Travis CI]
-
 ShadowVPN 是一个基于 libsodium 的高速、安全的 VPN。特别为低端硬件，如 OpenWRT 路由器设计。
 
 更多详情见[这里][Compare]。
